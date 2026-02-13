@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "nombre": "Lionel Messi",
+    "pais": "Argentina",
+    "posicion": "Delantero",
+    "dorsal": 10,
+    "imagen": "/images/messi.jpg",
+    "descripcion": "Legendario futbolista argentino, considerado uno de los mejores de la historia.",
+    "equipo": "Inter Miami",
+    "altura": "1.70m",
+    "peso": "72kg"
+  },
+  {
+    "id": 2,
+    "nombre": "Cristiano Ronaldo",
+    "pais": "Portugal",
+    "posicion": "Delantero",
+    "dorsal": 7,
+    "imagen": "/images/ronaldo.jpg",
+    "descripcion": "Delantero portugués de clase mundial con títulos en múltiples ligas europeas.",
+    "equipo": "Al Nassr",
+    "altura": "1.87m",
+    "peso": "84kg"
+  },
+  {
+    "id": 3,
+    "nombre": "Neymar Jr",
+    "pais": "Brasil",
+    "posicion": "Extremo",
+    "dorsal": 10,
+    "imagen": "/images/neymar.jpg",
+    "descripcion": "Talentoso extremo brasileño conocido por su velocidad y ragateo.",
+    "equipo": "Al-Hilal",
+    "altura": "1.75m",
+    "peso": "68kg"
+  },
+  {
+    "id": 4,
+    "nombre": "Kylian Mbappé",
+    "pais": "Francia",
+    "posicion": "Delantero",
+    "dorsal": 9,
+    "imagen": "/images/mbappe.jpg",
+    "descripcion": "Joven prodigio francés con velocidad y habilidad excepcional.",
+    "equipo": "Real Madrid",
+    "altura": "1.78m",
+    "peso": "73kg"
+  },
+  {
+    "id": 5,
+    "nombre": "Andrés Iniesta",
+    "pais": "España",
+    "posicion": "Centrocampista",
+    "dorsal": 6,
+    "imagen": "/images/iniesta.jpg",
+    "descripcion": "Legendario centrocampista español, maestro del control de balón.",
+    "equipo": "Vissel Kobe",
+    "altura": "1.72m",
+    "peso": "64kg"
+  },
+  {
+    "id": 6,
+    "nombre": "Robert Lewandowski",
+    "pais": "Polonia",
+    "posicion": "Delantero",
+    "dorsal": 9,
+    "imagen": "/images/lewandowski.jpg",
+    "descripcion": "Máximo goleador, conocido por su precisión y potencia en la cancha.",
+    "equipo": "Barcelona",
+    "altura": "1.85m",
+    "peso": "81kg"
+  },
+  {
+    "id": 7,
+    "nombre": "Vinicius Júnior",
+    "pais": "Brasil",
+    "posicion": "Extremo",
+    "dorsal": 7,
+    "imagen": "/images/vinicius.jpg",
+    "descripcion": "Extremo brasileño en su mejor momento, velocista peligroso.",
+    "equipo": "Real Madrid",
+    "altura": "1.80m",
+    "peso": "73kg"
+  },
+  {
+    "id": 8,
+    "nombre": "Erling Haaland",
+    "pais": "Noruega",
+    "posicion": "Delantero",
+    "dorsal": 9,
+    "imagen": "/images/haaland.jpg",
+    "descripcion": "Joven sensación europea con goles en diferentes ligas.",
+    "equipo": "Manchester City",
+    "altura": "1.94m",
+    "peso": "88kg"
+  },
+  {
+    "id": 9,
+    "nombre": "Mohamed Salah",
+    "pais": "Egipto",
+    "posicion": "Extremo",
+    "dorsal": 11,
+    "imagen": "/images/salah.jpg",
+    "descripcion": "Lidera ofensivamente con versatilidad en sus ataques.",
+    "equipo": "Liverpool",
+    "altura": "1.75m",
+    "peso": "71kg"
+  },
+  {
+    "id": 10,
+    "nombre": "Luka Modrić",
+    "pais": "Croacia",
+    "posicion": "Centrocampista",
+    "dorsal": 10,
+    "imagen": "/images/modric.jpg",
+    "descripcion": "Centrocampista versátil y ganador de múltiples títulos con Real Madrid.",
+    "equipo": "Real Madrid",
+    "altura": "1.72m",
+    "peso": "68kg"
+  }
+]
